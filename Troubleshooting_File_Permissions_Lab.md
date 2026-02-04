@@ -4,7 +4,7 @@ Troubleshooting File Permissions Lab
 
 Overview 
 
-In this lab, I worked with Linux file permissions, user accounts, and Sudo privileges. The goal was to create a file as the root user, attempt to access it as regular users, and troubleshoot why certain users could or couldn’t edit the file. This helped me understand how file permissions, directory permissions, and Sudo access interacted in a real Linux environment. 
+In this lab, I worked with Linux file permissions, user accounts, and Sudo privileges. The goal was to create a file as the root user, attempt to access it as regular users, and troubleshoot why certain users could or couldn’t edit the file. This helped me understand how file permissions, directory permissions, and Sudo access interact in a real Linux environment. 
 
 Objectives 
 
